@@ -1,0 +1,266 @@
+{
+  "categories": [
+    {
+      "id": 1,
+      "name": "Firewalls"
+    },
+    {
+      "id": 2,
+      "name": "Routers"
+    },
+    {
+      "id": 3,
+      "name": "Switches"
+    },
+    {
+      "id": 4,
+      "name": "Antivirus Licenses"
+    },
+    {
+      "id": 5,
+      "name": "VPN Licenses"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "category_id": 1,
+      "name": "Branch Firewall 100",
+      "description": "Entry-level security appliance",
+      "kind": "Hardware",
+      "sku": "FW-100",
+      "price": 4500.0,
+      "stock": 15,
+      "warranty": 12,
+      "duration": null
+    },
+    {
+      "id": 2,
+      "category_id": 1,
+      "name": "Business Firewall 200",
+      "description": "Security appliance with reporting",
+      "kind": "Hardware",
+      "sku": "FW-200",
+      "price": 7800.0,
+      "stock": 12,
+      "warranty": 24,
+      "duration": null
+    },
+    {
+      "id": 3,
+      "category_id": 1,
+      "name": "Enterprise Firewall 300",
+      "description": "High-throughput security appliance",
+      "kind": "Hardware",
+      "sku": "FW-300",
+      "price": 15000.0,
+      "stock": 8,
+      "warranty": 24,
+      "duration": null
+    },
+    {
+      "id": 4,
+      "category_id": 1,
+      "name": "Compact Firewall 50",
+      "description": "Compact office security appliance",
+      "kind": "Hardware",
+      "sku": "FW-050",
+      "price": 2900.0,
+      "stock": 20,
+      "warranty": 12,
+      "duration": null
+    },
+    {
+      "id": 5,
+      "category_id": 2,
+      "name": "Secure Router R1",
+      "description": "Router with basic access controls",
+      "kind": "Hardware",
+      "sku": "RT-R1",
+      "price": 1900.0,
+      "stock": 25,
+      "warranty": 12,
+      "duration": null
+    },
+    {
+      "id": 6,
+      "category_id": 2,
+      "name": "Business Router R2",
+      "description": "Business router with VPN support",
+      "kind": "Hardware",
+      "sku": "RT-R2",
+      "price": 3600.0,
+      "stock": 18,
+      "warranty": 12,
+      "duration": null
+    },
+    {
+      "id": 7,
+      "category_id": 2,
+      "name": "Dual WAN Router R3",
+      "description": "Router with two WAN ports",
+      "kind": "Hardware",
+      "sku": "RT-R3",
+      "price": 5600.0,
+      "stock": 10,
+      "warranty": 24,
+      "duration": null
+    },
+    {
+      "id": 8,
+      "category_id": 2,
+      "name": "Wireless Router R4",
+      "description": "Wireless office router",
+      "kind": "Hardware",
+      "sku": "RT-R4",
+      "price": 2400.0,
+      "stock": 30,
+      "warranty": 12,
+      "duration": null
+    },
+    {
+      "id": 9,
+      "category_id": 3,
+      "name": "Managed Switch S8",
+      "description": "8-port managed switch",
+      "kind": "Hardware",
+      "sku": "SW-S8",
+      "price": 1700.0,
+      "stock": 30,
+      "warranty": 12,
+      "duration": null
+    },
+    {
+      "id": 10,
+      "category_id": 3,
+      "name": "Managed Switch S16",
+      "description": "16-port managed switch",
+      "kind": "Hardware",
+      "sku": "SW-S16",
+      "price": 2800.0,
+      "stock": 20,
+      "warranty": 12,
+      "duration": null
+    },
+    {
+      "id": 11,
+      "category_id": 3,
+      "name": "Managed Switch S24",
+      "description": "24-port managed switch",
+      "kind": "Hardware",
+      "sku": "SW-S24",
+      "price": 4300.0,
+      "stock": 14,
+      "warranty": 24,
+      "duration": null
+    },
+    {
+      "id": 12,
+      "category_id": 3,
+      "name": "PoE Switch P8",
+      "description": "8-port Power-over-Ethernet switch",
+      "kind": "Hardware",
+      "sku": "SW-P8",
+      "price": 3500.0,
+      "stock": 18,
+      "warranty": 12,
+      "duration": null
+    },
+    {
+      "id": 13,
+      "category_id": 4,
+      "name": "Endpoint Protect Basic 1Y",
+      "description": "Single-device security license",
+      "kind": "Software",
+      "sku": "AV-BASIC-1Y",
+      "price": 550.0,
+      "stock": 100,
+      "warranty": null,
+      "duration": 365
+    },
+    {
+      "id": 14,
+      "category_id": 4,
+      "name": "Endpoint Protect Plus 1Y",
+      "description": "Advanced endpoint security license",
+      "kind": "Software",
+      "sku": "AV-PLUS-1Y",
+      "price": 850.0,
+      "stock": 100,
+      "warranty": null,
+      "duration": 365
+    },
+    {
+      "id": 15,
+      "category_id": 4,
+      "name": "Endpoint Protect Team 1Y",
+      "description": "Five-device protection license",
+      "kind": "Software",
+      "sku": "AV-TEAM-1Y",
+      "price": 2700.0,
+      "stock": 80,
+      "warranty": null,
+      "duration": 365
+    },
+    {
+      "id": 16,
+      "category_id": 4,
+      "name": "Endpoint Protect Basic 2Y",
+      "description": "Two-year device security license",
+      "kind": "Software",
+      "sku": "AV-BASIC-2Y",
+      "price": 990.0,
+      "stock": 70,
+      "warranty": null,
+      "duration": 730
+    },
+    {
+      "id": 17,
+      "category_id": 5,
+      "name": "Secure VPN Personal 1Y",
+      "description": "Individual VPN subscription",
+      "kind": "Software",
+      "sku": "VPN-PER-1Y",
+      "price": 650.0,
+      "stock": 100,
+      "warranty": null,
+      "duration": 365
+    },
+    {
+      "id": 18,
+      "category_id": 5,
+      "name": "Secure VPN Pro 1Y",
+      "description": "Professional VPN subscription",
+      "kind": "Software",
+      "sku": "VPN-PRO-1Y",
+      "price": 1200.0,
+      "stock": 80,
+      "warranty": null,
+      "duration": 365
+    },
+    {
+      "id": 19,
+      "category_id": 5,
+      "name": "Secure VPN Team 1Y",
+      "description": "Team VPN subscription",
+      "kind": "Software",
+      "sku": "VPN-TEAM-1Y",
+      "price": 3900.0,
+      "stock": 50,
+      "warranty": null,
+      "duration": 365
+    },
+    {
+      "id": 20,
+      "category_id": 5,
+      "name": "Secure VPN Personal 2Y",
+      "description": "Two-year VPN subscription",
+      "kind": "Software",
+      "sku": "VPN-PER-2Y",
+      "price": 1100.0,
+      "stock": 75,
+      "warranty": null,
+      "duration": 730
+    }
+  ]
+}

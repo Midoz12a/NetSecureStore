@@ -1,0 +1,11 @@
+FROM python:3.12-slim
+WORKDIR /app
+COPY requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
+COPY app.py catalog.json ./
+COPY templates ./templates
+COPY static ./static
+RUN mkdir -p /data
+ENV NETSECURE_DB=/data/store.sqlite3
+EXPOSE 8000
+CMD ["gunicorn", "--preload", "--bind", "0.0.0.0:8000", "--workers", "2", "app:app"]

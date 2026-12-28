@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="page"><a href="/">← Back to catalog</a><div class="detail">
+  <div class="visual large v{{ p.category_id }}"><span>{{ p.kind }}</span></div>
+  <div><div class="eyebrow">{{ p.category }}</div><h1>{{ p.name }}</h1><p>{{ p.description }}</p>
+  <p class="muted">SKU {{ p.sku }} · {{ p.stock }} available</p>
+  {% if p.warranty %}<p>Warranty {{ p.warranty }} months</p>{% endif %}
+  {% if p.duration %}<p>License duration {{ p.duration }} days</p>{% endif %}
+  <h2>{{ "{:,.2f}".format(p.price) }} EGP</h2>
+  <button onclick="addItem({{ p.id }})" {% if not p.stock %}disabled{% endif %}>Add to cart</button></div>
+</div></section>
+{% endblock %}

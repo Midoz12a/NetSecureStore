@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="page"><div class="eyebrow">ORDER RECEIPT</div><h1>Order #{{ order.id }}</h1>
+<p>{{ order.customer }} · {{ order.created }} · {{ order.status }}</p>
+<div class="panel"><table><thead><tr><th>Product</th><th>Qty</th><th>Amount</th></tr></thead><tbody>
+{% for line in lines %}<tr><td>{{ line.name }}</td><td>{{ line.quantity }}</td><td>{{ "%.2f"|format(line.quantity*line.unit_price) }} EGP</td></tr>{% endfor %}
+</tbody></table><p>Shipping {{ "%.2f"|format(order.shipping) }} EGP</p>
+<h2>Total {{ "%.2f"|format(order.total) }} EGP</h2></div><a href="/">Back to catalog</a></section>
+{% endblock %}

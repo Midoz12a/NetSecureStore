@@ -1,0 +1,19 @@
+services:
+  web:
+    image: netsecurestore-web:latest
+    build: .
+    ports:
+      - "127.0.0.1:8080:8000"
+    environment:
+      NETSECURE_DB: /data/store.sqlite3
+    volumes:
+      - store-data:/data
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/', timeout=5)"]
+      interval: 15s
+      timeout: 7s
+      retries: 5
+      start_period: 10s
+    restart: unless-stopped
+volumes:
+  store-data:

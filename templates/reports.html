@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="page"><div class="eyebrow">STORE ANALYTICS</div><h1>Business reports</h1>
+<div class="metrics"><div class="panel"><span>Orders</span><strong>{{ summary.count }}</strong></div>
+<div class="panel"><span>Revenue</span><strong>{{ "{:,.0f}".format(summary.revenue) }} EGP</strong></div></div>
+<div class="panel"><h2>Best sellers</h2><table><thead><tr><th>Product</th><th>Units</th></tr></thead>
+<tbody>{% for p in best %}<tr><td>{{ p.name }}</td><td>{{ p.units }}</td></tr>{% endfor %}</tbody></table></div>
+<div class="panel"><h2>Low stock</h2><table><thead><tr><th>Product</th><th>Stock</th></tr></thead>
+<tbody>{% for p in low %}<tr><td>{{ p.name }}</td><td>{{ p.stock }}</td></tr>{% else %}<tr><td colspan="2">No low-stock products</td></tr>{% endfor %}</tbody></table></div>
+<div class="panel"><h2>Recent orders</h2><table><thead><tr><th>Order</th><th>Date</th><th>Total</th></tr></thead>
+<tbody>{% for o in orders %}<tr><td><a href="/orders/{{ o.id }}">#{{ o.id }}</a></td><td>{{ o.created[:10] }}</td><td>{{ "{:,.2f}".format(o.total) }} EGP</td></tr>{% endfor %}</tbody></table></div>
+</section>
+{% endblock %}
