@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Account | NetSecure Store</title>
+<link rel="stylesheet" href="/static/style.css">
+<style>
+.account-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px;margin:32px auto}
+.account-card{padding:28px;border:1px solid #cbd5e1;border-radius:16px;background:#fff;color:#172033}
+.account-card label{display:block;margin:16px 0 6px;font-weight:600}
+.account-card input{box-sizing:border-box;width:100%;padding:12px;border:1px solid #cbd5e1;border-radius:8px}
+.account-card button{margin-top:20px;padding:12px 20px;border:0;border-radius:8px;background:#234c91;color:white;opacity:.7}
+.account-note{color:#526078}
+</style>
+</head>
+<body>
+<header><div class="shell nav"><a class="brand" href="/"><span class="mark">N</span> NetSecure <small>STORE</small></a><nav><a href="/">Catalog</a><a href="/cart">Cart</a></nav></div></header>
+<main class="shell">
+<h1>My account</h1>
+<p class="account-note">Interface preview. Account actions are not connected yet.</p>
+<div class="account-grid">
+<section class="account-card"><h2>Login</h2>
+<label for="login-email">Email</label><input id="login-email" type="email" placeholder="you@example.com" disabled>
+<label for="login-password">Password</label><input id="login-password" type="password" placeholder="Password" disabled>
+<button type="button" disabled>Login</button></section>
+<section class="account-card"><h2>Sign up</h2>
+<label for="signup-name">Full name</label><input id="signup-name" placeholder="Full name" disabled>
+<label for="signup-email">Email</label><input id="signup-email" type="email" placeholder="you@example.com" disabled>
+<label for="signup-password">Password</label><input id="signup-password" type="password" placeholder="Password" disabled>
+<button type="button" disabled>Create account</button></section>
+</div>
+</main>
+<footer><div class="shell">NetSecure Store · University project demo</div></footer>
+</body></html>
