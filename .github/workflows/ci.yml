@@ -33,3 +33,36 @@ jobs:
           name: netsecurestore-image
           path: netsecurestore-image.tar
           retention-days: 7
+
+  deploy:
+    needs: build
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Configure AWS credentials
+        uses: aws-actions/configure-aws-credentials@v4
+        with:
+          aws-access-key-id: ${{ secrets.AWS_ACCESS_KEY_ID }}
+          aws-secret-access-key: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
+          aws-region: ${{ secrets.AWS_REGION }}
+
+      - name: Package and deploy to Elastic Beanstalk
+        env:
+          APP_NAME: netsecure-store
+          ENV_NAME: Netsecure-store-env
+          VERSION: v-${{ github.run_number }}
+        run: |
+          zip -r deploy.zip . -x ".git/*" ".github/*" "*.sqlite3" ".venv/*" "*.tar"
+          BUCKET=$(aws elasticbeanstalk create-storage-location --query S3Bucket --output text)
+          aws s3 cp deploy.zip "s3://$BUCKET/$APP_NAME/$VERSION.zip"
+          aws elasticbeanstalk create-application-version \
+            --application-name "$APP_NAME" \
+            --version-label "$VERSION" \
+            --source-bundle S3Bucket="$BUCKET",S3Key="$APP_NAME/$VERSION.zip"
+          aws elasticbeanstalk update-environment \
+            --application-name "$APP_NAME" \
+            --environment-name "$ENV_NAME" \
+            --version-label "$VERSION"
